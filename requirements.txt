@@ -1,0 +1,7 @@
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+anthropic>=0.34.0
+groq>=0.11.0
+pypdf>=4.2.0
+streamlit>=1.36.0
+numpy>=1.26.0
